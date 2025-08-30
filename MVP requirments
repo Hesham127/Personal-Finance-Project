@@ -1,0 +1,25 @@
+
+Functional Requirements:
+- Create/login and log out accounts
+- Create/list expense categories
+- Add expense transactions (date, amount, account, category, note)
+- List/filter expenses by month
+- Reports: total expenses - monthly totals per category
+
+Non-Functional Requirements:
+1) Interface
+The system must provide a simple console interface with a menu for navigation.
+
+2) Storage
+The system must store data locally using file-based storage (JSON or CSV).
+
+3) Code Quality
+The system should use Java collections
+The design should separate concerns using services and repository interfaces.
+
+4) Testing
+The system must include unit tests for core logic such as reports and input validation.
+
+5) Extensibility
+The system should be designed in a way that allows replacing the file repository with a database in the future without major changes to business logic.
+

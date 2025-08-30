@@ -1,0 +1,35 @@
+User Stories – Financial Management System
+
+This file lists all potential user stories without classification.  
+(See roadmap.md for release planning.)
+
+---
+
+1) Profile & Auth
+- User can create an account and log in/out.
+- User can update personal information later.
+
+2) Transactions
+- User can add, remove, or edit a payment.
+- User can add details/notes for each payment.
+- User can list and filter transactions.
+
+3) Income
+- User can add personal income.
+- User can receive balance alerts based on income.
+
+4) Insights & Reports
+- User can see insights about spending.
+- User can view balances per account.
+- User can view monthly totals per category.
+
+5) Alerts & Notifications
+- User can receive alerts for installments or subscriptions.
+- User can set spending limits (weekly/monthly) and get notified.
+
+6) Extra Features (future ideas)
+- User can scan a bill and the app auto-add a transaction.
+- User can use multiple currencies.
+- User can receive AI tips for smarter spending.
+- User can unlock gamification features (badges, streaks).
+
